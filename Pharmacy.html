@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare Pharmacy - Your Trusted Health Partner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>💊 HealthCare Pharmacy</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to HealthCare Pharmacy</h2>
+                <p>Your trusted partner for health and wellness</p>
+                <button class="cta-button">Shop Now</button>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products">
+            <div class="container">
+                <h2>Our Products</h2>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">📦</div>
+                            <figcaption>Pain Relief</figcaption>
+                        </figure>
+                        <h3>Pain Relief Medicines</h3>
+                        <p>Over-the-counter pain relievers for headaches and body aches</p>
+                        <p class="price">$5.99 - $12.99</p>
+                        <button class="add-to-cart" data-product="Pain Relief">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">🧪</div>
+                            <figcaption>Vitamins</figcaption>
+                        </figure>
+                        <h3>Vitamin Supplements</h3>
+                        <p>Essential vitamins for daily health and immunity boost</p>
+                        <p class="price">$8.99 - $15.99</p>
+                        <button class="add-to-cart" data-product="Vitamins">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">🩹</div>
+                            <figcaption>First Aid</figcaption>
+                        </figure>
+                        <h3>First Aid Supplies</h3>
+                        <p>Bandages, antiseptics, and other emergency care items</p>
+                        <p class="price">$3.99 - $9.99</p>
+                        <button class="add-to-cart" data-product="First Aid">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">💊</div>
+                            <figcaption>Cold & Flu</figcaption>
+                        </figure>
+                        <h3>Cold & Flu Relief</h3>
+                        <p>Effective remedies for cold, cough, and flu symptoms</p>
+                        <p class="price">$4.99 - $11.99</p>
+                        <button class="add-to-cart" data-product="Cold & Flu">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">🧴</div>
+                            <figcaption>Skincare</figcaption>
+                        </figure>
+                        <h3>Skincare Products</h3>
+                        <p>Dermatologist-approved skincare for all skin types</p>
+                        <p class="price">$6.99 - $18.99</p>
+                        <button class="add-to-cart" data-product="Skincare">Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <figure>
+                            <div class="product-image">🧘</div>
+                            <figcaption>Wellness</figcaption>
+                        </figure>
+                        <h3>Wellness & Natural Remedies</h3>
+                        <p>Natural supplements for overall wellness and balance</p>
+                        <p class="price">$7.99 - $19.99</p>
+                        <button class="add-to-cart" data-product="Wellness">Add to Cart</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Prescription Filling</h3>
+                        <p>Fast and accurate prescription filling with our experienced pharmacists</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Health Consultations</h3>
+                        <p>Free consultations with our licensed pharmacists for health advice</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Home Delivery</h3>
+                        <p>Convenient home delivery service for all your pharmacy needs</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Vaccination Services</h3>
+                        <p>Professional vaccination services for adults and children</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-content">
+                    <aside class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <p><strong>Address:</strong> 123 Health Street, Medicine City, MC 12345</p>
+                        <p><strong>Phone:</strong> (555) 123-4567</p>
+                        <p><strong>Email:</strong> info@healthcarepharmacy.com</p>
+                        <p><strong>Hours:</strong> Mon-Fri: 9AM-6PM, Sat: 10AM-4PM, Sun: Closed</p>
+                    </aside>
+
+                    <form class="contact-form" id="contactForm">
+                        <fieldset>
+                            <legend>Send us a message</legend>
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-button">Send Message</button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Modal -->
+        <aside id="cartModal" class="cart-modal">
+            <div class="cart-content">
+                <button class="close-cart">&times;</button>
+                <h3>Shopping Cart</h3>
+                <div id="cartItems" class="cart-items"></div>
+                <div class="cart-footer">
+                    <p id="cartTotal">Total: $0.00</p>
+                    <button id="checkoutBtn" class="checkout-button">Checkout</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 HealthCare Pharmacy. All rights reserved.</p>
+            <nav>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#sitemap">Sitemap</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
